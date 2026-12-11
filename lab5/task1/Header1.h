@@ -21,7 +21,7 @@ public:
     float b(float x) const;
 
     std::string GetName() const;
-    virtual float GetDamage() const;                            
+    float GetDamage() const;                            
     float GetWeight() const;
     WeaponType GetType() const;                                
     void SetDamage(float d);
