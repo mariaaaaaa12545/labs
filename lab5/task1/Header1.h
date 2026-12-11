@@ -13,7 +13,7 @@ private:
 public:
     weapon(std::string Name, float Damage, float Weight, WeaponType Type);
     weapon();
-    virtual ~weapon();                                           
+    ~weapon();                                           
 
     void printInfo() const;
     bool a(int maxx) const;
@@ -25,9 +25,6 @@ public:
     float GetWeight() const;
     WeaponType GetType() const;                                
     void SetDamage(float d);
-
-    bool operator>(const weapon& other) const;
-    bool operator<(const weapon& other) const;
 
     friend class Characteristic;
 };
